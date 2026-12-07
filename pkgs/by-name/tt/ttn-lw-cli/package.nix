@@ -10,16 +10,16 @@
 
 buildGo127Module (finalAttrs: {
   pname = "ttn-lw-cli";
-  version = "3.36.2";
+  version = "3.37.0";
 
   src = fetchFromGitHub {
     owner = "TheThingsNetwork";
     repo = "lorawan-stack";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-f6IiOtPsZ/quW4ikhfIzvJ7ego5bw4QofSRVyx1Rr8M=";
+    hash = "sha256-+u+jsVVcRC+bBLSmm4WoW6/whQtU8ZQpdaySRfiIKwg=";
   };
 
-  vendorHash = "sha256-Q33T8+9KuEswIQqUQhCH7dkJxjEEY89SnyihpkyvFIE=";
+  vendorHash = "sha256-wIq9RCKS+CEGLse0aC87XQvhEVuVgpcF+0oLWhlkoJA=";
 
   subPackages = [ "cmd/ttn-lw-cli" ];
 

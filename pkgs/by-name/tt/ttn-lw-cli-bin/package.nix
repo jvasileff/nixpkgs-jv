@@ -13,25 +13,25 @@ let
   srcs = {
     x86_64-linux = {
       suffix = "linux_amd64";
-      hash = "sha256-61AshMtJwOTRHgTbtDiWnrFd7M48slbYHZM2fe62KY0=";
+      hash = "sha256-lwn63NxB0oMOoY9Uwnf3vDFYbASczCsrAP7SC9GU0Ds=";
     };
     aarch64-linux = {
       suffix = "linux_arm64";
-      hash = "sha256-qDlKuzr8Or7pak7R9VW5nmbarhp4T+7fufr/37PE2ho=";
+      hash = "sha256-LwVl4hyg334TbYedbl5+q1KCrnZOFrRvXxpDyh8yhRM=";
     };
     x86_64-darwin = {
       suffix = "darwin_amd64";
-      hash = "sha256-5qimOBEFDvOs9LOAYCeqj19kbJRAEsI0rJwSBdNvWCs=";
+      hash = "sha256-XRG7R8+0WqcDCRKwl1+Ljx3miZ/Wj1Bf3POX+Q810Ik=";
     };
     aarch64-darwin = {
       suffix = "darwin_arm64";
-      hash = "sha256-ig0+wb0Ct5WgtqIaBryOFF0etc7orqNkyGNUvbtlZ5w=";
+      hash = "sha256-Erauqj/V43Kb5sRPnJN6i4nG99e2gFP9JHVt+EUelwc=";
     };
   };
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "ttn-lw-cli-bin";
-  version = "3.36.2";
+  version = "3.37.0";
 
   src =
     let
